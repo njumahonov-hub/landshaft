@@ -1,0 +1,26 @@
+[
+    {
+        "id": "0810b23a-79a4-4c6f-b5cb-c76b0985a7dc",
+        "category": "mountain",
+        "name": "everest",
+        "img": "http://localhost:4001/images/photo_1765709710941.jpg"
+    },
+    {
+        "id": "e4fb0249-bfcc-4dd6-be79-4ffdf91f3782",
+        "category": "mounrain",
+        "name": "erebor",
+        "img": "http://localhost:4001/images/photo_1765709815103.jpg"
+    },
+    {
+        "id": "e9757497-4472-4ceb-89bf-8369beed2735",
+        "category": "animal",
+        "name": "fox",
+        "img": "http://localhost:4001/images/photo_1765710430530.jpg"
+    },
+    {
+        "id": "d91a1950-b9bb-4e88-965d-1035bbde9ad9",
+        "category": "sky",
+        "name": "sun",
+        "img": "http://localhost:4001/images/photo_1765710504518.jpg"
+    }
+]
